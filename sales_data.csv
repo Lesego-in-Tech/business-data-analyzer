@@ -1,0 +1,202 @@
+Order_ID,Date,Product,Category,Quantity,Unit_Price,Unit_Cost,Region
+ORD-0001,10/10/2025,USB Keyboard,Electronics,3,399.99,220,Cape Town
+ORD-0002,01/02/2025,Ballpoint Pen Pack,Stationery,3,59.99,21,Johannesburg
+ORD-0003,23/12/2025,Desk Organizer,Stationery,3,129.99,62,Durban
+ORD-0004,07/07/2025,Backpack,Lifestyle,1,549.99,315,Pretoria
+ORD-0005,16/05/2025,Desk Organizer,Stationery,1,129.99,62,Durban
+ORD-0006,27/05/2025,Office Chair Cushion,Home & Office,4,279.99,145,Pretoria
+ORD-0007,24/03/2025,Ballpoint Pen Pack,Stationery,1,59.99,21,Johannesburg
+ORD-0008,10/11/2025,Desk Organizer,Stationery,4,129.99,62,Durban
+ORD-0009,04/10/2025,USB Keyboard,Electronics,3,399.99,220,Cape Town
+ORD-0010,12/06/2025,Notebook A5,Stationery,5,39.99,14,Durban
+ORD-0011,13/03/2025,Backpack,Lifestyle,1,549.99,315,Johannesburg
+ORD-0012,19/07/2025,Ballpoint Pen Pack,Stationery,1,59.99,21,Durban
+ORD-0013,29/09/2025,Office Chair Cushion,Home & Office,1,279.99,145,Johannesburg
+ORD-0014,27/11/2025,Office Chair Cushion,Home & Office,1,279.99,145,Pretoria
+ORD-0015,11/03/2025,Backpack,Lifestyle,2,549.99,315,Pretoria
+ORD-0016,01/05/2025,USB Keyboard,Electronics,1,399.99,220,Durban
+ORD-0017,09/06/2025,Office Chair Cushion,Home & Office,1,279.99,145,Durban
+ORD-0018,05/02/2025,Backpack,Lifestyle,1,549.99,315,Cape Town
+ORD-0019,21/10/2025,Ballpoint Pen Pack,Stationery,4,59.99,21,Johannesburg
+ORD-0020,29/03/2025,Notebook A5,Stationery,3,39.99,14,Johannesburg
+ORD-0021,14/03/2025,Backpack,Lifestyle,4,549.99,315,Durban
+ORD-0022,12/10/2025,Wireless Mouse,Electronics,3,249.99,135,Durban
+ORD-0023,12/10/2025,Phone Charger,Electronics,2,179.99,82,Pretoria
+ORD-0024,14/01/2025,Ballpoint Pen Pack,Stationery,1,59.99,21,Johannesburg
+ORD-0025,01/09/2025,Ballpoint Pen Pack,Stationery,3,59.99,21,Pretoria
+ORD-0026,29/01/2025,Ballpoint Pen Pack,Stationery,4,59.99,21,Durban
+ORD-0027,22/07/2025,Desk Organizer,Stationery,1,129.99,62,Johannesburg
+ORD-0028,09/08/2025,Desk Organizer,Stationery,1,129.99,62,Pretoria
+ORD-0029,20/03/2025,Office Chair Cushion,Home & Office,1,279.99,145,Cape Town
+ORD-0030,13/01/2025,Notebook A5,Stationery,1,39.99,14,Johannesburg
+ORD-0031,13/04/2025,Desk Lamp,Home & Office,5,329.99,175,Durban
+ORD-0032,16/02/2025,Phone Charger,Electronics,2,179.99,82,Durban
+ORD-0033,31/08/2025,Office Chair Cushion,Home & Office,2,279.99,145,Durban
+ORD-0034,28/04/2025,Notebook A5,Stationery,1,39.99,14,Johannesburg
+ORD-0035,02/02/2025,USB Keyboard,Electronics,4,399.99,220,Pretoria
+ORD-0036,19/09/2025,Travel Mug,Lifestyle,1,219.99,105,Pretoria
+ORD-0037,25/02/2025,Office Chair Cushion,Home & Office,2,279.99,145,Pretoria
+ORD-0038,02/03/2025,Travel Mug,Lifestyle,2,219.99,105,Johannesburg
+ORD-0039,19/08/2025,Travel Mug,Lifestyle,2,219.99,105,Johannesburg
+ORD-0040,06/05/2025,Notebook A5,Stationery,1,39.99,14,Cape Town
+ORD-0041,28/11/2025,Notebook A5,Stationery,2,39.99,14,Johannesburg
+ORD-0042,06/10/2025,Travel Mug,Lifestyle,5,219.99,105,Durban
+ORD-0043,19/09/2025,Phone Charger,Electronics,4,179.99,82,
+ORD-0044,29/01/2025,Ballpoint Pen Pack,Stationery,1,59.99,21,Cape Town
+ORD-0045,16/06/2025,USB Keyboard,Electronics,3,399.99,220,Johannesburg
+ORD-0046,23/10/2025,Bluetooth Speaker,Electronics,2,699.99,410,Johannesburg
+ORD-0047,09/11/2025,Ballpoint Pen Pack,Stationery,1,59.99,21,Durban
+ORD-0048,31/08/2025,Backpack,Lifestyle,2,549.99,315,Durban
+ORD-0049,02/08/2025,USB Keyboard,Electronics,1,399.99,220,Johannesburg
+ORD-0050,04/10/2025,Water Bottle,Lifestyle,2,149.99,68,Johannesburg
+ORD-0051,30/06/2025,Bluetooth Speaker,Electronics,1,699.99,410,Johannesburg
+ORD-0052,05/09/2025,Phone Charger,Electronics,1,179.99,82,Pretoria
+ORD-0053,04/03/2025,Backpack,Lifestyle,1,549.99,315,Pretoria
+ORD-0054,13/06/2025,Office Chair Cushion,Home & Office,1,279.99,145,Pretoria
+ORD-0055,09/01/2025,Phone Charger,Electronics,1,179.99,82,Pretoria
+ORD-0056,20/06/2025,Office Chair Cushion,Home & Office,4,279.99,145,Johannesburg
+ORD-0057,27/06/2025,Phone Charger,Electronics,3,179.99,82,Cape Town
+ORD-0058,28/02/2025,Ballpoint Pen Pack,Stationery,2,59.99,21,Pretoria
+ORD-0059,08/04/2025,Backpack,Lifestyle,5,549.99,315,Pretoria
+ORD-0060,07/11/2025,Phone Charger,Electronics,2,179.99,82,Johannesburg
+ORD-0061,29/10/2025,Notebook A5,Stationery,1,39.99,14,Johannesburg
+ORD-0062,21/04/2025,Desk Lamp,Home & Office,2,329.99,175,Johannesburg
+ORD-0063,03/09/2025,Water Bottle,Lifestyle,1,149.99,68,Durban
+ORD-0064,24/09/2025,Phone Charger,Electronics,3,179.99,82,Durban
+ORD-0065,09/02/2025,Phone Charger,Electronics,2,179.99,82,Johannesburg
+ORD-0066,28/03/2025,Desk Lamp,Home & Office,1,329.99,175,Pretoria
+ORD-0067,16/05/2025,Desk Organizer,Stationery,1,129.99,62,Durban
+ORD-0068,18/12/2025,Backpack,Lifestyle,1,549.99,315,Cape Town
+ORD-0069,17/04/2025,Water Bottle,Lifestyle,2,149.99,68,Johannesburg
+ORD-0070,28/12/2025,Desk Organizer,Stationery,5,129.99,62,Johannesburg
+ORD-0071,17/01/2025,Desk Organizer,Stationery,1,129.99,62,Cape Town
+ORD-0072,25/02/2025,Ballpoint Pen Pack,Stationery,5,59.99,21,Durban
+ORD-0073,22/11/2025,Desk Lamp,Home & Office,1,329.99,175,Pretoria
+ORD-0074,21/06/2025,Desk Lamp,Home & Office,1,329.99,175,Durban
+ORD-0075,30/08/2025,Notebook A5,Stationery,2,39.99,14,Johannesburg
+ORD-0076,26/09/2025,Notebook A5,Stationery,3,39.99,14,Johannesburg
+ORD-0077,08/12/2025,Wireless Mouse,Electronics,5,249.99,135,Johannesburg
+ORD-0078,25/01/2025,Bluetooth Speaker,Electronics,4,699.99,410,Johannesburg
+ORD-0079,07/03/2025,Travel Mug,Lifestyle,1,219.99,105,Cape Town
+ORD-0080,17/01/2025,Water Bottle,Lifestyle,1,149.99,68,Johannesburg
+ORD-0081,11/10/2025,Office Chair Cushion,Home & Office,1,279.99,145,Pretoria
+ORD-0082,08/06/2025,Office Chair Cushion,Home & Office,1,279.99,145,Johannesburg
+ORD-0083,25/03/2025,Bluetooth Speaker,Electronics,1,699.99,410,Durban
+ORD-0084,20/12/2025,USB Keyboard,Electronics,1,399.99,220,Pretoria
+ORD-0085,11/09/2025,Office Chair Cushion,Home & Office,4,279.99,145,Johannesburg
+ORD-0086,12/11/2025,Desk Organizer,Stationery,4,129.99,62,Durban
+ORD-0087,27/09/2025,USB Keyboard,Electronics,4,399.99,220,Johannesburg
+ORD-0088,27/07/2025,USB Keyboard,Electronics,5,399.99,220,Pretoria
+ORD-0089,20/04/2025,Office Chair Cushion,Home & Office,1,279.99,,Durban
+ORD-0090,25/04/2025,Ballpoint Pen Pack,Stationery,5,59.99,21,Johannesburg
+ORD-0091,04/12/2025,Office Chair Cushion,Home & Office,2,279.99,145,Pretoria
+ORD-0092,24/02/2025,Wireless Mouse,Electronics,3,249.99,135,Johannesburg
+ORD-0093,21/02/2025,Travel Mug,Lifestyle,3,219.99,105,Cape Town
+ORD-0094,02/03/2025,Ballpoint Pen Pack,Stationery,2,59.99,21,Cape Town
+ORD-0095,21/10/2025,Travel Mug,Lifestyle,2,219.99,105,Durban
+ORD-0096,06/11/2025,Ballpoint Pen Pack,Stationery,1,59.99,21,Johannesburg
+ORD-0097,30/10/2025,Phone Charger,Electronics,1,179.99,82,Johannesburg
+ORD-0098,02/05/2025,Backpack,Lifestyle,2,549.99,315,Pretoria
+ORD-0099,13/11/2025,Office Chair Cushion,Home & Office,4,279.99,145,Pretoria
+ORD-0100,13/02/2025,Water Bottle,Lifestyle,1,149.99,68,Pretoria
+ORD-0101,26/08/2025,USB Keyboard,Electronics,5,399.99,220,Pretoria
+ORD-0102,13/07/2025,Desk Lamp,Home & Office,1,329.99,175,Johannesburg
+ORD-0103,30/09/2025,Office Chair Cushion,Home & Office,4,279.99,145,Johannesburg
+ORD-0104,18/11/2025,Backpack,Lifestyle,1,549.99,315,Pretoria
+ORD-0105,23/02/2025,Notebook A5,Stationery,1,39.99,14,Johannesburg
+ORD-0106,04/12/2025,Backpack,Lifestyle,1,549.99,315,Cape Town
+ORD-0107,02/03/2025,Water Bottle,Lifestyle,1,149.99,68,Johannesburg
+ORD-0108,16/06/2025,Phone Charger,Electronics,1,179.99,82,Johannesburg
+ORD-0109,21/01/2025,Travel Mug,Lifestyle,1,219.99,105,Johannesburg
+ORD-0110,06/06/2025,Bluetooth Speaker,Electronics,2,699.99,410,Durban
+ORD-0111,24/05/2025,Backpack,Lifestyle,4,549.99,315,Pretoria
+ORD-0112,26/09/2025,Phone Charger,Electronics,5,179.99,82,Cape Town
+ORD-0113,16/01/2025,Desk Organizer,Stationery,2,129.99,62,Johannesburg
+ORD-0114,25/03/2025,Bluetooth Speaker,Electronics,1,699.99,410,Pretoria
+ORD-0115,01/06/2025,Office Chair Cushion,Home & Office,1,279.99,145,Johannesburg
+ORD-0116,04/12/2025,Wireless Mouse,Electronics,2,249.99,135,Johannesburg
+ORD-0117,01/11/2025,USB Keyboard,Electronics,1,399.99,220,Cape Town
+ORD-0118,09/09/2025,Wireless Mouse,Electronics,1,249.99,135,Cape Town
+ORD-0119,26/11/2025,Backpack,Lifestyle,1,549.99,315,Durban
+ORD-0120,31/07/2025,Office Chair Cushion,Home & Office,4,279.99,145,Durban
+ORD-0121,12/10/2025,Water Bottle,Lifestyle,3,149.99,68,Pretoria
+ORD-0122,28/04/2025,USB Keyboard,Electronics,2,399.99,220,Cape Town
+ORD-0123,18/06/2025,Desk Lamp,Home & Office,4,329.99,175,Durban
+ORD-0124,02/04/2025,Notebook A5,Stationery,1,39.99,14,Johannesburg
+ORD-0125,24/06/2025,Ballpoint Pen Pack,Stationery,1,59.99,21,Johannesburg
+ORD-0126,04/05/2025,Ballpoint Pen Pack,Stationery,1,59.99,21,Johannesburg
+ORD-0127,30/04/2025,Travel Mug,Lifestyle,2,219.99,105,Durban
+ORD-0128,27/03/2025,Notebook A5,Stationery,1,39.99,14,Cape Town
+ORD-0129,01/12/2025,Travel Mug,Lifestyle,4,219.99,105,Johannesburg
+ORD-0130,18/06/2025,Ballpoint Pen Pack,Stationery,2,59.99,21,Cape Town
+ORD-0131,27/08/2025,Ballpoint Pen Pack,Stationery,1,59.99,21,Pretoria
+ORD-0132,07/10/2025,Backpack,Lifestyle,3,549.99,315,Johannesburg
+ORD-0133,26/09/2025,Bluetooth Speaker,Electronics,1,699.99,410,Durban
+ORD-0134,03/07/2025,Bluetooth Speaker,Electronics,0,699.99,410,Johannesburg
+ORD-0135,13/08/2025,Office Chair Cushion,Home & Office,3,279.99,145,Durban
+ORD-0136,31/07/2025,USB Keyboard,Electronics,1,399.99,220,Cape Town
+ORD-0137,20/02/2025,Travel Mug,Lifestyle,5,219.99,105,Durban
+ORD-0138,29/05/2025,Office Chair Cushion,Home & Office,2,279.99,145,Durban
+ORD-0139,18/10/2025,Office Chair Cushion,Home & Office,5,279.99,145,Johannesburg
+ORD-0140,21/09/2025,Office Chair Cushion,Home & Office,2,279.99,145,Johannesburg
+ORD-0141,13/08/2025,Desk Organizer,Stationery,1,129.99,62,Pretoria
+ORD-0142,03/01/2025,Bluetooth Speaker,Electronics,2,699.99,410,Pretoria
+ORD-0143,10/07/2025,Travel Mug,Lifestyle,3,219.99,105,Durban
+ORD-0144,08/07/2025,Backpack,Lifestyle,2,549.99,315,Pretoria
+ORD-0145,06/12/2025,USB Keyboard,Electronics,4,399.99,220,Johannesburg
+ORD-0146,21/09/2025,USB Keyboard,Electronics,1,399.99,220,Durban
+ORD-0147,02/06/2025,Travel Mug,Lifestyle,5,219.99,105,Durban
+ORD-0148,24/09/2025,Backpack,Lifestyle,1,549.99,315,Cape Town
+ORD-0149,06/10/2025,Backpack,Lifestyle,3,549.99,315,Johannesburg
+ORD-0150,14/07/2025,Phone Charger,Electronics,1,179.99,82,Johannesburg
+ORD-0151,23/02/2025,Office Chair Cushion,Home & Office,1,279.99,145,Pretoria
+ORD-0152,27/09/2025,Office Chair Cushion,Home & Office,2,279.99,145,Durban
+ORD-0153,21/07/2025,Bluetooth Speaker,Electronics,5,699.99,410,Durban
+ORD-0154,12/08/2025,Office Chair Cushion,Home & Office,2,279.99,145,Johannesburg
+ORD-0155,27/12/2025,Water Bottle,Lifestyle,1,149.99,68,Cape Town
+ORD-0156,04/06/2025,Travel Mug,Lifestyle,1,219.99,105,Cape Town
+ORD-0157,21/08/2025,Desk Lamp,Home & Office,1,329.99,175,Pretoria
+ORD-0158,12/01/2025,USB Keyboard,Electronics,3,399.99,220,Johannesburg
+ORD-0159,15/06/2025,USB Keyboard,Electronics,3,399.99,220,Johannesburg
+ORD-0160,20/12/2025,Backpack,Lifestyle,2,549.99,315,Pretoria
+ORD-0161,21/04/2025,Wireless Mouse,Electronics,2,249.99,135,Durban
+ORD-0162,18/07/2025,Office Chair Cushion,Home & Office,1,279.99,145,Cape Town
+ORD-0163,17/11/2025,Wireless Mouse,Electronics,3,249.99,135,Cape Town
+ORD-0164,16/01/2025,Phone Charger,Electronics,1,179.99,82,Cape Town
+ORD-0165,31/08/2025,Wireless Mouse,Electronics,1,249.99,135,Johannesburg
+ORD-0166,06/09/2025,Water Bottle,Lifestyle,5,149.99,68,Johannesburg
+ORD-0167,29/03/2025,Bluetooth Speaker,Electronics,2,699.99,410,Durban
+ORD-0168,23/10/2025,USB Keyboard,Electronics,1,399.99,220,Cape Town
+ORD-0169,28/08/2025,Phone Charger,Electronics,5,179.99,82,Johannesburg
+ORD-0170,27/02/2025,Wireless Mouse,Electronics,1,249.99,135,Pretoria
+ORD-0171,20/10/2025,Office Chair Cushion,Home & Office,5,279.99,145,Cape Town
+ORD-0172,31/03/2025,Bluetooth Speaker,Electronics,1,699.99,410,Durban
+ORD-0173,05/12/2025,Office Chair Cushion,Home & Office,1,279.99,145,Durban
+ORD-0174,27/10/2025,Backpack,Lifestyle,4,549.99,315,Johannesburg
+ORD-0175,15/03/2025,Ballpoint Pen Pack,Stationery,1,59.99,21,Pretoria
+ORD-0176,17/07/2025,USB Keyboard,Electronics,3,399.99,220,Durban
+ORD-0177,07/11/2025,USB Keyboard,Electronics,2,399.99,220,Durban
+ORD-0178,20/01/2025,USB Keyboard,Electronics,1,399.99,220,Johannesburg
+ORD-0179,17/09/2025,USB Keyboard,Electronics,2,399.99,220,Pretoria
+ORD-0180,05/07/2025,Office Chair Cushion,Home & Office,1,279.99,145,Pretoria
+ORD-0181,16/01/2025,Wireless Mouse,Electronics,1,249.99,135,Durban
+ORD-0182,31/05/2025,Desk Lamp,Home & Office,1,329.99,175,Johannesburg
+ORD-0183,08/03/2025,Backpack,Lifestyle,2,549.99,315,Pretoria
+ORD-0184,18/07/2025,Office Chair Cushion,Home & Office,4,279.99,145,Durban
+ORD-0185,28/07/2025,Desk Lamp,Home & Office,2,329.99,175,Cape Town
+ORD-0186,17/07/2025,USB Keyboard,Electronics,1,399.99,220,Pretoria
+ORD-0187,13/09/2025,Desk Organizer,Stationery,1,129.99,62,Cape Town
+ORD-0188,27/02/2025,Water Bottle,Lifestyle,1,149.99,68,Pretoria
+ORD-0189,28/05/2025,Travel Mug,Lifestyle,5,219.99,105,Johannesburg
+ORD-0190,22/12/2025,Ballpoint Pen Pack,Stationery,1,59.99,21,Johannesburg
+ORD-0191,22/04/2025,USB Keyboard,Electronics,2,399.99,220,Pretoria
+ORD-0192,27/05/2025,Ballpoint Pen Pack,Stationery,3,59.99,21,Pretoria
+ORD-0193,30/05/2025,USB Keyboard,Electronics,4,399.99,220,Pretoria
+ORD-0194,08/08/2025,Bluetooth Speaker,Electronics,1,699.99,410,Johannesburg
+ORD-0195,02/06/2025,Phone Charger,Electronics,2,179.99,82,Johannesburg
+ORD-0196,04/02/2025,Ballpoint Pen Pack,Stationery,2,59.99,21,Pretoria
+ORD-0197,14/09/2025,Water Bottle,Lifestyle,2,149.99,68,Durban
+ORD-0198,14/08/2025,Water Bottle,Lifestyle,1,149.99,68,Durban
+ORD-0199,20/07/2025,Notebook A5,Stationery,1,39.99,14,Durban
+ORD-0200,12/07/2025,Ballpoint Pen Pack,Stationery,1,59.99,21,Pretoria
+ORD-0018,05/02/2025,Backpack,Lifestyle,1,549.99,315,Cape Town
